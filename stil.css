@@ -38,6 +38,8 @@ h1 span{color:var(--rust)}
 .section-head p:not(.kicker){font-size:clamp(1rem,2vw,1.15rem);max-width:60ch;color:var(--soft)}
 .outdoors,.questions{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .outdoors article{min-width:0;background:var(--sage);border:1px solid var(--line);border-radius:3px;padding:23px}
+.cycling-photo{margin:16px 0 0}
+.cycling-photo figcaption{margin-top:6px;color:var(--soft);font-size:.875rem}
 .outdoors svg{display:block;width:52px;fill:none;stroke:var(--green);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;margin-bottom:20px}
 h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:8px}
 .outdoors p,.questions p,.feature p:not(.kicker),.attrappen p:not(.kicker),.timeline p:not(.kicker){color:var(--soft)}
