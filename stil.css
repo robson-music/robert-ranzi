@@ -79,6 +79,8 @@ h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:8px}
 .timeline{display:grid;gap:26px;align-content:center}
 .timeline article{border-left:2px solid #9aa891;padding-left:17px}
 .timeline .textlink{display:inline-block;margin-top:8px}
+.farewell{padding-block:36px;text-align:center}
+.farewell p+p{margin-top:8px}
 .footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:15px;padding-block:24px}
 @media(max-width:780px){.wrap{width:calc(100% - 52px)}.hero{gap:26px}.lead{font-size:.95rem}.outdoors article{padding:14px}.music-grid{grid-template-columns:1.15fr 1fr}.index{font-size:.63rem}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}.site-head{align-items:flex-start;flex-direction:column;padding-block:12px}.site-head nav{column-gap:18px;row-gap:5px}nav a{font-size:.83rem}.hero,.outdoors,.questions,.music-grid,.work-grid{grid-template-columns:1fr}.hero{padding-block:30px 42px}.hero h1{font-size:clamp(4.5rem,17vw,6.5rem)}.portrait{max-width:450px;margin-right:6px}.portrait img{aspect-ratio:5/4;object-position:center 36%}.index{flex-wrap:wrap;gap:2px 12px}.outdoors article{padding:17px}.outdoors svg{margin-bottom:12px}.questions article{padding-top:13px}.amp{width:100%;min-height:120px;aspect-ratio:2.5/1;font-size:3rem}.work-grid>.section-head{margin-bottom:0}.archive li{align-items:flex-start;flex-direction:column}.footer>div{flex-basis:100%}}
