@@ -98,3 +98,12 @@ h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:8px}
 .project .textlink{margin-top:auto}
 .featured-project{border-top:3px solid var(--rust)}
 @media(max-width:600px){.project-grid{grid-template-columns:1fr}}
+
+.tabletennis-note{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:center;gap:clamp(18px,4vw,48px);margin-top:24px;padding:clamp(18px,3.8vw,40px);background:var(--sage);border:1px solid var(--line);border-radius:3px}
+.tabletennis-note h3{margin-top:10px}
+.tabletennis-note p:not(.kicker),.tabletennis-note figcaption{color:var(--soft)}
+.tabletennis-note p+p{margin-top:10px}
+.tabletennis-note figure{width:min(100%,290px);justify-self:end}
+.tabletennis-note img{border-radius:2px}
+.tabletennis-note figcaption{font-size:.84rem;margin-top:8px}
+@media(max-width:600px){.tabletennis-note{grid-template-columns:minmax(0,1fr)}.tabletennis-note figure{justify-self:start}}
