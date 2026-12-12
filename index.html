@@ -21,6 +21,16 @@
 .gesellschaft-beitrag h4{font-size:1.07rem;margin:24px 0 6px}
 .gesellschaft-beitrag > p + p:not(.gesellschaft-anlass){margin-top:14px}
 .gesellschaft-anlass{color:var(--soft);font-size:.875rem;border-top:1px solid var(--line);margin-top:24px;padding-top:12px}
+.archive .dsun-entry{display:block;padding-block:18px 22px}
+.dsun-heading,.dsun-content{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px 24px}
+.dsun-heading{align-items:center;margin-bottom:12px}
+.dsun-heading h4{margin:0;font-size:1.04rem}
+.dsun-heading a{justify-self:end}
+.dsun-content p{color:var(--soft)}
+.dsun-content p+p{margin-top:10px}
+.dsun-content img{border-radius:3px}
+.dsun-content figcaption{color:var(--soft);font-size:.84rem;margin-top:6px}
+@media(max-width:680px){.dsun-heading,.dsun-content{grid-template-columns:1fr}.dsun-heading a{justify-self:start}}
 </style>
 </head>
 <body>
@@ -134,7 +144,23 @@
 <div class="archive">
 <h3>Frühere Stationen</h3>
 <ul>
-<li><span><b>Daniela.Sun &amp; Band</b><small>E-Gitarre · LiveStage Tirol, 2023</small></span><a class="textlink" href="https://www.livestage-tirol.com/event/dsun-1">Zum Auftritt <span aria-hidden="true">↗</span></a></li>
+<li class="dsun-entry" id="d-sun">
+<div class="dsun-heading">
+<div><h4>Daniela.Sun &amp; Band</h4><small>E-Gitarre · LiveStage Tirol, 2023</small></div>
+<a class="textlink" href="https://www.livestage-tirol.com/event/dsun-1">Zum Auftritt <span aria-hidden="true">↗</span></a>
+</div>
+<div class="dsun-content">
+<div>
+<p>Mit Daniela.Sun &amp; Band hatten wir einen guten Start und viele eigene Lieder. Daniela hat die Band mit viel Enthusiasmus geleitet und viel in Studioaufnahmen und Promotion investiert.</p>
+<p>Mit der Zeit gingen unsere Vorstellungen davon, wie wir proben und uns auf Auftritte vorbereiten, auseinander. Für mich gehört dazu, dass jeder sein Instrument selbst stimmt, beim Soundcheck sagen kann, was er auf dem Monitor braucht, und sich auch rhythmisch vorbereitet. Da hilft mir regelmäßiges Üben mit dem Metronom.</p>
+<p>Auf einige unserer Aufnahmen bin ich bis heute stolz. Bei diesen Songs habe ich alle Bass-, Akustik- und E-Gitarrenspuren eingespielt.</p>
+</div>
+<figure>
+<img src="bilder/d-sun-tirol-laeuft.webp" width="1200" height="675" alt="Drei Bandmitglieder jubeln auf der Bühne bei Tirol läuft" loading="lazy" decoding="async">
+<figcaption>Daniela.Sun &amp; Band bei „Tirol läuft“.</figcaption>
+</figure>
+</div>
+</li>
 <li><span><b>Retired Rockstars</b><small>Gesang &amp; Gitarre · Rock- und Pop-Cover</small></span><a class="textlink" href="https://www.staffler.at/files/CD-Booklet_undoder.pdf#page=3">CD-Booklet <span aria-hidden="true">↗</span></a></li>
 <li><span><b>David Blum &amp; Band</b><small>Bass · Innsbruck</small></span><a class="textlink" href="https://www.ostermann.ws/music/">Bandfoto &amp; Rückblick <span aria-hidden="true">↗</span></a></li>
 <li><span><b>Armin Staffler</b><small>Musikalische Zusammenarbeit · „und oder“ und „aber auch“</small></span><a class="textlink" href="https://www.staffler.at/liedermacher/aber-auch-2025">Zum Album <span aria-hidden="true">↗</span></a></li>
