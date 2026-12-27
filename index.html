@@ -31,13 +31,34 @@
 .dsun-content img{border-radius:3px}
 .dsun-content figcaption{color:var(--soft);font-size:.84rem;margin-top:6px}
 @media(max-width:680px){.dsun-heading,.dsun-content{grid-template-columns:1fr}.dsun-heading a{justify-self:start}}
+
+.life-intro{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
+.life-copy{color:var(--soft);min-width:0}
+.life-copy h3,.life-subhead{color:var(--ink);line-height:1.15}
+.life-copy p+p{margin-top:12px}
+.life-copy ul{padding-left:1.3rem}
+.life-copy li+li{margin-top:8px}
+.life-thought{border-left:3px solid var(--rust);padding:10px 0 10px 16px;font-family:var(--serif);font-size:clamp(1.2rem,2.4vw,1.55rem);line-height:1.35;color:var(--ink)}
+.life-photo img{border-radius:3px}
+.life-photo figcaption,.life-source{color:var(--soft);font-size:.875rem;margin-top:8px}
+.life-subhead{margin:38px 0 16px}
+.life-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.life-grid li{border:1px solid var(--line);border-radius:3px;background:var(--sage);padding:clamp(15px,2.3vw,24px)}
+.life-grid h4{margin:0 0 8px;line-height:1.35;font-size:1.05rem}
+.life-number{display:block;color:var(--rust);font-size:.78rem;letter-spacing:.1em;margin-bottom:8px}
+.life-grid p{color:var(--soft)}
+.life-practice{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,5vw,56px);margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
+.life-conclusion{max-width:76ch;margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.life-source{border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:850px){.life-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.life-intro,.life-grid,.life-practice{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <a class="skip" href="#inhalt">Zum Inhalt</a>
 <header class="wrap site-head">
 <a class="mark" href="#start" aria-label="Robert Ranzi, Start"><span>RR</span> ROBERT RANZI</a>
-<nav aria-label="Hauptnavigation"><a href="#draussen">Draußen</a><a href="#gesundheit">Gesundheit</a><a href="#gesellschaft">Gesellschaft</a><a href="#musik">Musik</a><a href="#arbeit">Arbeit</a><a href="#projekte">Projekte</a></nav>
+<nav aria-label="Hauptnavigation"><a href="#draussen">Draußen</a><a href="#gesundheit">Gesundheit</a><a href="#lebensprinzipien">Lebensprinzipien</a><a href="#gesellschaft">Gesellschaft</a><a href="#musik">Musik</a><a href="#arbeit">Arbeit</a><a href="#projekte">Projekte</a></nav>
 </header>
 <main id="inhalt" tabindex="-1">
 <section id="start" class="wrap hero" aria-labelledby="name">
@@ -111,6 +132,67 @@
 </div>
 <p><a class="textlink" href="dokumente/was-haelt-uns-gesund-2025.pdf" download>„Was hält uns gesund?“ – Vortragsfolien vom Komplementär-Medizinischen-Dialog 2025 herunterladen (PDF, 10 MB)</a></p>
 <a class="textlink" href="https://www.standort-tirol.at/gesundheitskongress-tirol-was-haelt-uns-gesund-18juni2026">Gesundheitskongress Tirol 2026 <span aria-hidden="true">↗</span></a>
+</div>
+</section>
+
+
+<section id="lebensprinzipien" class="wrap block life" aria-labelledby="life-title">
+<header class="section-head"><p class="kicker"><span></span> PSYCHOLOGIE / PERSÖNLICHE ENTWICKLUNG</p><h2 id="life-title">Dem Leben eine Richtung geben.</h2><p>Als Psychologe und Coach habe ich mich viele Jahre mit Lebensprinzipien beschäftigt. Hier möchte ich einige Erkenntnisse und Anregungen zur bewussten Gestaltung des eigenen Lebens weitergeben.</p></header>
+<div class="life-intro">
+<div class="life-copy">
+<h3>Die Grundidee</h3>
+<p>Der Mensch hat die Fähigkeit, sein Leben bewusst zu gestalten, Verantwortung zu übernehmen und einen positiven Beitrag zur Welt zu leisten.</p>
+<p>Was uns daran hindert, sind häufig die vielen ungeklärten, unerledigten und unausgesprochenen Dinge unseres Alltags. Sie beanspruchen unsere Aufmerksamkeit, binden unsere Energie und erschweren es uns, zu erkennen, was uns wirklich wichtig ist.</p>
+<p class="life-thought">Schaffe Klarheit in deinem Leben, damit Raum für Kreativität, persönliche Entwicklung, Mitgefühl und sinnvolles Handeln entsteht.</p>
+</div>
+<figure class="life-photo"><img src="bilder/lebensprinzipien-wegweiser.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="Gelber Wanderwegweiser vor einer Tiroler Berglandschaft mit mehreren möglichen Wegen"><figcaption>Viele Wege stehen uns offen. Welchen wollen wir gehen?</figcaption></figure>
+</div>
+<h3 class="life-subhead">Zwölf Lebensbereiche</h3>
+<ol class="life-grid">
+<li><h4><span class="life-number" aria-hidden="true">01</span> Das persönliche Umfeld – Ordnung schaffen</h4><p>Gestalte deine Umgebung bewusst. Äußere Ordnung, Sauberkeit und ein achtsamer Umgang mit dem eigenen Erscheinungsbild schaffen Orientierung und Freiraum für Kreativität.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">02</span> Geld – Finanzielle Verantwortung übernehmen</h4><p>Gehe bewusst und verantwortungsvoll mit deinen finanziellen Möglichkeiten um. Erfülle deine Verpflichtungen, behalte den Überblick und setze deine Mittel für Dinge ein, die dir etwas bedeuten.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">03</span> Zeit – Das eigene Leben strukturieren</h4><p>Entscheide bewusst, womit du deine Lebenszeit verbringst. Setze Prioritäten und mache dir täglich klar, was du erreichen möchtest. Struktur schafft Freiraum für das Wesentliche.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">04</span> Wertschätzung – Das Selbstverständliche wieder wahrnehmen</h4><p>Erkenne die Menschen, die dich lieben, unterstützen und dein Leben bereichern. Zeige ihnen deine Dankbarkeit und bringe zum Ausdruck, welchen Beitrag sie zu deinem Leben leisten.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">05</span> Emotionen – Gefühle wahrnehmen und zulassen</h4><p>Sei ehrlich zu dir selbst. Nimm deine Gefühle wahr, anstatt sie zu verdrängen oder zu verleugnen. Wer Zugang zu seinen eigenen Emotionen hat, kann auch anderen Menschen mit mehr Verständnis und Mitgefühl begegnen.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">06</span> Vereinbarungen – Verbindlichkeit leben</h4><p>Halte deine Zusagen ein. Wenn du eine Vereinbarung nicht erfüllen kannst, sprich es offen an und vereinbare etwas Neues. Übernimm Verantwortung für dein Wort.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">07</span> Unausgesprochenes – Kommunikation ermöglichen</h4><p>Sprich aus, was ausgesprochen werden sollte. Ungeklärte Konflikte, zurückgehaltene Gefühle und vermiedene Gespräche belasten Beziehungen und beanspruchen mentale Energie.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">08</span> Gesundheit – Verantwortung für den eigenen Körper übernehmen</h4><p>Behandle deinen Körper als Grundlage deiner Lebensqualität. Regelmäßige Bewegung, ausgewogene Ernährung, ausreichend Erholung und ein bewusster Umgang mit den eigenen Gewohnheiten bilden dafür die Basis.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">09</span> Persönliche Beziehungen – Klarheit schaffen</h4><p>Reflektiere, welche Bedeutung Menschen in deinem Leben haben. Kläre gegenseitige Erwartungen, Bedürfnisse und Vorstellungen. Gestalte Beziehungen bewusst, anstatt sie ausschließlich aus Gewohnheit fortzuführen.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">10</span> Partnerschaft und Intimität – Wahrhaftigkeit leben</h4><p>Nähe entsteht durch Ehrlichkeit, Vertrauen und die Bereitschaft, sich auch mit unangenehmen Wahrheiten auseinanderzusetzen. Dazu gehört der Mut, sich authentisch und verletzlich zu zeigen.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">11</span> Ziele – Dem Leben eine Richtung geben</h4><p>Entwickle eine Vorstellung davon, wohin du möchtest. Setze dir konkrete Ziele, überprüfe deine Entwicklung und lerne auch aus dem Scheitern. Ziele geben Orientierung und ermöglichen bewusste Kurskorrekturen.</p></li>
+<li><h4><span class="life-number" aria-hidden="true">12</span> Begonnenes abschließen – Handlungsfähigkeit stärken</h4><p>Bringe Dinge zu Ende, die du begonnen hast, oder entscheide bewusst, sie zu beenden. Unerledigte Aufgaben binden Aufmerksamkeit. Abschlüsse schaffen Zufriedenheit und Platz für Neues.</p></li>
+</ol>
+<div class="life-practice">
+<div class="life-copy">
+<h3>Achtsamkeit und Meditation</h3>
+<p>Neben dem aktiven Gestalten des Lebens braucht es auch die Fähigkeit, innezuhalten und einfach wahrzunehmen. Zwei Übungen können dabei helfen:</p>
+<ul>
+<li><strong>Die fünf Sinne:</strong> Geräusche, Berührungen, Gerüche, Geschmack und Licht bewusst wahrnehmen, ohne alles sofort analysieren oder bewerten zu müssen.</li>
+<li><strong>Das Beobachten der Gedanken:</strong> Gedanken kommen und gehen lassen, ohne jedem Gedanken zu folgen oder sich mit ihm zu identifizieren.</li>
+</ul>
+<p>Beide Übungen können dabei unterstützen, gegenwärtig zu sein und Abstand zu den eigenen automatischen Reaktionen zu gewinnen.</p>
+</div>
+<div class="life-copy">
+<h3>Tägliche Selbstreflexion</h3>
+<p>Die zwölf Lebensbereiche dienen als Orientierung für eine regelmäßige persönliche Standortbestimmung. Dabei geht es nicht um Perfektion, sondern um Bewusstheit und kontinuierliche Entwicklung. Am Ende eines Tages kann ich mich fragen:</p>
+<ul>
+<li>Wo habe ich heute bewusst gehandelt?</li>
+<li>Was habe ich vermieden oder aufgeschoben?</li>
+<li>Wem habe ich meine Wertschätzung gezeigt?</li>
+<li>Was beschäftigt mich emotional?</li>
+<li>Wo bin ich mir selbst und anderen gegenüber ehrlich gewesen?</li>
+<li>Was habe ich heute abgeschlossen?</li>
+<li>Welchen Unterschied habe ich heute für mich oder andere gemacht?</li>
+</ul>
+</div>
+</div>
+<div class="life-copy life-conclusion">
+<h3>Welchen Unterschied möchte ich mit meinem Leben machen?</h3>
+<p>Die Antwort darauf muss mir kein anderer Mensch, kein spiritueller Lehrer und kein Lebensberater vorgeben. Sie kann sich entwickeln, wenn ich bereit bin, mein eigenes Leben aufmerksam zu betrachten und die Dinge zu klären, die mich daran hindern, meine Möglichkeiten zu entfalten.</p>
+<p>Dabei ergänzen sich Verstand und Gefühl, Achtsamkeit und Handeln, Selbstverantwortung und Mitgefühl.</p>
+<p>Es geht nicht darum, das eigene Ego zu bekämpfen, das Denken abzuschalten oder sich vom Leben treiben zu lassen. Es geht darum, sich seiner selbst bewusst zu werden, die Realität möglichst klar zu erkennen und auf dieser Grundlage verantwortungsvoll zu handeln.</p>
+<p class="life-thought">Ich kann nicht alles beeinflussen, was mir im Leben widerfährt. Aber ich kann lernen, bewusst damit umzugehen, Entscheidungen zu treffen und dort etwas zu verändern, wo es in meinen Möglichkeiten liegt.</p>
+<p class="life-source">Inspiriert vom Jahreskurs „Making the Difference You Want to Make“ von Ron Smothermon und Keith Mascarenhas, mit eigenen Ergänzungen.</p>
 </div>
 </section>
 
